@@ -1,6 +1,6 @@
 ﻿namespace TipCalculator2
 {
-    public partial class MainPage : ContentPage
+    public partial class MainPage : ContentPage 
     {
         public MainPage()
         {
@@ -11,7 +11,7 @@
         {
             // outra forma de realizar conversão
             // double refeicao = Convert.ToDouble(RefeicaoEntry.Text);
-            double refeicao = Double.Parse(refeicao.Text);
+            double refeicao = Double.Parse(RefeicaoEntry . Text);
             double porcentagem = Double.Parse(PorcentagemEntry.Text);
             int qtdPessoas = Int32.Parse(QtdPessoasEntry.Text);
             double gorjeta = refeicao * (porcentagem / 100);

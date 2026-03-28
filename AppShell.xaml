@@ -5,10 +5,19 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:Tipcalculator2"
     Title="Tipcalculator2">
+    <TabBar>
 
-    <ShellContent
-        Title="Home"
+        <ShellContent
+        Title="Sobre o projeto"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
+
+        <ShellContent
+        Title="Sobre o projeto"
+        ContentTemplate="{DataTemplate local:Sobre}"
+        Route="Sobre" />
+
+    </TabBar>
+
 
 </Shell>
